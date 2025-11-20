@@ -7,16 +7,16 @@ This repository contains the merged configuration of Caelestia and Omarchy dotfi
 To install these dotfiles on a fresh Arch Linux system (e.g., Omarchy ISO), run the following command:
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/YOUR_USERNAME/omartia-dots/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/Z-Rh0/omartia-dots/main/install.sh)
 ```
 
-*(Replace `YOUR_USERNAME` with your GitHub username)*
+*(Replace `Z-Rh0` with your GitHub username)*
 
 ## Manual Installation
 
 1.  Clone this repository:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/omartia-dots.git ~/.omartia-dots
+    git clone https://github.com/Z-Rh0/omartia-dots.git ~/.omartia-dots
     ```
 2.  Run the installer:
     ```bash

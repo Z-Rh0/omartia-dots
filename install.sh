@@ -3,7 +3,7 @@
 
 set -e
 
-REPO_URL="https://github.com/YOUR_USERNAME/omartia-dots" # User will replace this
+REPO_URL="https://github.com/Z-Rh0/omartia-dots" # User will replace this
 DOTS_DIR="$HOME/.omartia-dots"
 CONFIG_DIR="$HOME/.config"
 LOCAL_BIN="$HOME/.local/bin"
